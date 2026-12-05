@@ -2,23 +2,9 @@
 
 Educational illustrations used in the Arabic medical guides. These are anatomical reference illustrations, not patient scans or AI-generated medical diagrams.
 
-## DBCLS TogoTV illustrations
+## Original illustrations
 
-Creator: DataBase Center for Life Science (DBCLS), TogoTV; designer erico.
-License: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/
-Original gallery: https://togotv.dbcls.jp/en/pics.html
-Distribution source: https://github.com/duerrsimon/bioicons/tree/main/static/icons/cc-by-4.0/Human_physiology/DBCLS
-
-- Anterior_view_of_knee_joint.svg
-- Sagittal_section_through_knee_joint.svg
-- Anterior_view_of_male_pelvis.svg
-- frontal_section_through_hip_joint.svg
-- Anterior_view_of_the_elbow_joint.svg
-- Anterior_view_of_ligaments_of_right_hand.svg
-- Posterior_view_of_ligaments_of_right_hand.svg
-- Medial_view_of_bones_of_right_foot.svg
-
-SVG exports were cleaned of editor metadata, external DTD declarations and editor-only foreign objects. Visible anatomical artwork was retained.
+The hip, knee (patellofemoral), pelvis and elbow diagrams previously taken from DBCLS TogoTV via Bioicons were replaced on 5 December 2026 by original schematic illustrations drawn for this site, stored in /assets/illustrations/.
 
 ## OpenStax illustrations
 
