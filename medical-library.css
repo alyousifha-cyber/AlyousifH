@@ -36,3 +36,5 @@
   #science .library-journey{margin-bottom:10px}
   #science{padding-bottom:85px}
 }
+
+.clinic-address{font-style:normal;display:grid;gap:6px;margin:0 0 22px;padding:16px 18px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:rgba(255,255,255,.05)}.clinic-address strong{color:#fff;font-size:16px}.clinic-address span{color:#C6D2DC;font-size:15px}.clinic-address a{color:#E1C37D;font-weight:800;font-size:14px;justify-self:start}
