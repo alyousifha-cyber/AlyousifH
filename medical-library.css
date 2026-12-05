@@ -38,3 +38,11 @@
 }
 
 .clinic-address{font-style:normal;display:grid;gap:6px;margin:0 0 22px;padding:16px 18px;border:1px solid rgba(255,255,255,.18);border-radius:12px;background:rgba(255,255,255,.05)}.clinic-address strong{color:#fff;font-size:16px}.clinic-address span{color:#C6D2DC;font-size:15px}.clinic-address a{color:#E1C37D;font-weight:800;font-size:14px;justify-self:start}
+
+.hero-name{font-size:clamp(34px,5vw,60px);line-height:1.25}.hero-name .hero-role{display:block;font-size:clamp(18px,2vw,24px);font-weight:500;color:#52677b;margin-top:12px;line-height:1.6}
+.hero-tagline{font-family:var(--font-head);font-size:clamp(20px,2.4vw,28px);font-weight:600;color:#0f2c59;margin:18px 0 6px}.hero-tagline em{color:#b99564;font-style:normal}
+.filter-tier{flex-basis:100%;font-family:var(--font-head);font-size:14px;font-weight:700;color:#b99564;margin-top:6px}
+.library-tier{margin-top:34px;padding:28px;border-radius:24px;background:#fff;border:1px solid #e3eaf2}.library-tier-general{background:#f7f9fc}
+.library-tier-heading h3{font-size:clamp(26px,3vw,34px);color:#0f2c59;margin:4px 0 6px}.library-tier-heading p{margin:0 0 6px;color:#52677b}
+.library-group-heading h4{font-size:24px;color:#0f2c59;margin:0 0 6px}
+@media(max-width:620px){.library-tier{padding:18px 14px;margin-top:22px}#science .filter-tier{flex-basis:auto;align-self:center;padding-inline:6px}.library-group-heading h4{font-size:21px}}
