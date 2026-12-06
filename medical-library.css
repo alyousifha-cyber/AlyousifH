@@ -104,3 +104,28 @@
 #science .library-journey span,#science .library-journey p{font-size:13px}
 #science .library-journey b{font-size:20px}
 @media(max-width:620px){#science .library-group .science-grid{grid-template-columns:1fr!important}#science .library-group .science-card{flex:auto}}
+
+/* Refined hero hierarchy and restored library palette. */
+#home.h2-hero .h2-patient-title.hero-name{font-size:clamp(30px,3.5vw,48px);line-height:1.3;letter-spacing:0}
+#home .hero-name .hero-role{font-size:clamp(16px,1.5vw,20px);line-height:1.6}
+#home .hero-tagline{font-size:clamp(16px,1.8vw,23px);line-height:1.6}
+#home .h2-patient-intro{font-size:16px;line-height:1.8}
+.library-surgeon-photo{margin:12px 0 16px;border-radius:16px;overflow:hidden;max-height:260px;background:#eef4f8}
+.library-surgeon-photo img{display:block;width:100%;height:260px;object-fit:cover;object-position:center 35%}
+#science details.library-group{border-inline-start:4px solid var(--library-accent,#123D63);background:var(--library-bg,#EEF4F8)}
+#science details[data-library-group="joints"],#science details[data-library-group="knee"]{--library-accent:#123D63;--library-bg:#EEF4F8}
+#science details[data-library-group="arthroplasty"],#science details[data-library-group="hand"]{--library-accent:#14766F;--library-bg:#EDF7F5}
+#science details[data-library-group="fractures"],#science details[data-library-group="foot"]{--library-accent:#A7781E;--library-bg:#FBF6E9}
+#science details[data-library-group="journey"],#science details[data-library-group="back"]{--library-accent:#674A9A;--library-bg:#F1ECFA}
+#science summary.library-group-heading{color:var(--library-accent,#123D63)}
+#science summary::after{color:var(--library-accent,#123D63)}
+#science .science-card.science-tone-navy{background:linear-gradient(145deg,#fff,#EEF4F8)}
+#science .science-card.science-tone-teal{background:linear-gradient(145deg,#fff,#EDF7F5)}
+#science .science-card.science-tone-gold{background:linear-gradient(145deg,#fff,#FBF6E9)}
+@media(max-width:620px){
+#home.h2-hero .h2-patient-title.hero-name{font-size:25px;line-height:1.35}
+#home .hero-name .hero-role{font-size:15px;margin-top:7px}
+#home .hero-tagline{font-size:16px;margin:10px 0 4px}
+#home .h2-patient-intro{font-size:16px;margin:12px 0 16px}
+.library-surgeon-photo img{height:180px}
+}
